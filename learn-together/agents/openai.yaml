@@ -1,0 +1,13 @@
+interface:
+  display_name: Учимся с Плюшей
+  short_description: Учёба в разговоре по источникам с сохранением прогресса
+  default_prompt: 'Используй $learn-together для короткого занятия по моему учебному
+    треку: восстанови источники и прогресс, задай один вопрос и сохрани результат.'
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
+# Ирина Михайлова. Создано в сотрудничестве с ИИ-ассистентом Плюшей и Codex · https://mihailovaperm.ru · CC BY 4.0

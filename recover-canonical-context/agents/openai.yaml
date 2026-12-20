@@ -1,0 +1,13 @@
+interface:
+  display_name: Recover Canonical Context
+  short_description: Verify project state before relying on memory
+  default_prompt: Use $recover-canonical-context to verify the canonical project context
+    before answering or preparing a downstream task.
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+# Ирина Михайлова. Создано в сотрудничестве с ИИ-ассистентом Плюшей и Codex · https://mihailovaperm.ru · CC BY 4.0
